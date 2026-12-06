@@ -5,8 +5,8 @@
 </h1>
 
 <p align="center">
-  <strong>The Future of Automated Journalism.</strong><br/>
-  Monitor wires, discover trends, and synthesize high-fidelity reports using a professional AI-native editorial surface.
+  <strong>AI-powered editorial platform.</strong><br/>
+  Monitor news sources, discover trends and generate articles.
 </p>
 
 <p align="center">
@@ -29,7 +29,9 @@
 
 ## What It Does
 
-**AutoPress** is a fully automated AI-native news surface. It monitors global wire services and performs state-of-the-art synthesis to deliver high-authority reporting without human intervention.
+**AutoPress** collects source material, tracks news trends and generates AI-assisted articles. Generated content should be verified against its sources.
+
+[Live application](https://press.minianon.in) · [Project overview](https://minianon.in/projects/autopress)
 
 | Output | Description |
 |---|---|
